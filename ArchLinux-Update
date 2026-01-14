@@ -1,0 +1,16 @@
+# Update Archlinux to latest Version
+
+you can update Archlinux to latest version via 2 command!
+
+1. Upgrade OS via sudo pacman
+
+$ > sudo pacman -Syu
+
+2. Reboot your System 
+
+$ > reboot
+
+now waiting boot successfully finally you got it "Archlinux Latest version"
+you can check via Kernel
+
+$ > uname -r
